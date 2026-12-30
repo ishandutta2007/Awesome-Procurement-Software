@@ -158,6 +158,7 @@ The repositories below are organized by category and sorted in **descending orde
 | **[getredash/redash](https://github.com/getredash/redash)** | [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers) | Data visualization and query platform to build live charts and alerts on procurement transaction tables and supplier delivery times. | Live SQL Dashboards, Alerting |
 
 ---
+- [TrackDealSignal SaaS Renewal Benchmarks](https://github.com/shixinquanwpx-design/trackdealsignal-saas-renewal-benchmarks) - Open CC BY 4.0 dataset covering 200+ B2B SaaS written notice windows and renewal benchmarks (Zenodo DOI: `10.5281/zenodo.25711518`), paired with a read-only MIT [MCP server](https://github.com/shixinquanwpx-design/trackdealsignal-mcp).
 
 ### 📐 Procurement Data Standards & Specifications
 
